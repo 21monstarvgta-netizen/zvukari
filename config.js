@@ -2,5 +2,5 @@
 window.APP_CONFIG = {
   owner: '21monstarvgta-netizen',
   repo: 'zvukari',
-  authUrl: ''
+  authUrl: 'https://zvukari-auth.21monstarvgta.workers.dev'
 };
