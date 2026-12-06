@@ -1,4 +1,5 @@
 let adminToken = '';
+let adminSession = '';
 
 window.showAdmin = function showAdmin() {
   stopAll();
@@ -26,6 +27,7 @@ window.showAdmin = function showAdmin() {
       });
       const result = await response.json();
       if (!response.ok || !result.session) throw new Error(result.error || `Ошибка входа: ${response.status}`);
+      adminSession = result.session;
       await gh(cfg.owner,cfg.repo,'instruments.json','GET',null,key);
       adminToken = key;
       form.reset();
@@ -48,7 +50,7 @@ async function openAdminPanel() {
   heading.nextElementSibling.textContent = 'Добавляй инструменты и выбирай, какие встроенные инструменты видны посетителям.';
   const logout = document.createElement('button');
   logout.type = 'button'; logout.className = 'secondary'; logout.textContent = 'Выйти';
-  logout.onclick = () => {adminToken=''; window.showAdmin();};
+  logout.onclick = () => {adminToken=''; adminSession=''; window.showAdmin();};
   heading.before(logout);
   const visibility = document.createElement('section');
   visibility.className = 'form-card';
