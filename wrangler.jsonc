@@ -1,0 +1,13 @@
+{
+  "name": "zvukari-auth",
+  "main": "auth-worker.js",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "vars": {
+    "ADMIN_USERNAME": "DJArthur",
+    "SITE_ORIGIN": "https://21monstarvgta-netizen.github.io"
+  },
+  "secrets": {
+    "required": ["ADMIN_PASSWORD", "SESSION_SECRET"]
+  }
+}
