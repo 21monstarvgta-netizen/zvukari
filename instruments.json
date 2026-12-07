@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "custom-mxde4rag",
+    "name": "Лягушка",
+    "type": "single",
+    "image": "uploads/custom-mxde4rag/cover.jpg",
+    "tone": "#637d78",
+    "description": "Нажимай и играй.",
+    "notes": [
+      {
+        "label": "Ква",
+        "audio": "uploads/custom-mxde4rag/sound-1.m4a"
+      }
+    ],
+    "custom": true
+  }
+]
