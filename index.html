@@ -6,19 +6,21 @@
   <meta name="theme-color" content="#10151b">
   <meta name="description" content="Коллекция музыкальных инструментов, на которых можно играть прямо в браузере.">
   <title>Звукари — играй где угодно</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261208e">
 </head>
 <body>
   <div id="app">
     <header class="topbar">
       <a class="brand" href="#/" aria-label="Звукари, на главную"><span class="brand-mark">◖♪◗</span><span>Звукари</span></a>
-      <button id="admin-link" class="top-link" type="button">Добавить инструмент</button>
+      <a class="top-link" href="#/studio">Студия</a><button id="admin-link" class="top-link" type="button">Добавить инструмент</button>
     </header>
     <main id="view"></main>
     <footer class="footer">Музыка начинается с одного касания.</footer>
   </div>
-  <script src="config.js?v=2" defer></script>
+  <script src="config.js" defer></script>
   <script src="admin.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=20261208e" defer></script><script src="instruments-v2.js?v=20261208e" defer></script><script src="midi-examples.js?v=20261208e" defer></script><script src="studio.js?v=20261208e" defer></script>
 </body>
 </html>
+
+

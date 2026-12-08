@@ -1,0 +1,13 @@
+Images generated with built-in image_gen. One prompt per subject:
+organ: a beautiful vintage wooden two-manual organ console with organ pipes
+flute: one silver concert flute positioned diagonally
+harp: a full-size golden wooden concert harp
+strings-ensemble: a violin and cello together
+music-box: an open antique wooden music box with visible brass cylinder
+soft-bass: a dark teal electric bass guitar
+clarinet: one black wood clarinet with silver keys
+marimba: a wooden concert marimba with resonator pipes
+accordion: a vintage red accordion with ivory keys
+Template: Create one square photorealistic musical instrument catalog photograph: {subject}. Entire instrument visible centered with generous margins. Match a premium catalog series: seamless dark blue charcoal studio floor and background, soft warm side lighting, realistic wood and metal materials, subtle grounding shadow. No people, no lettering, no logos.
+Files: images/{id}-v2.png
+Audio: synthesized Web Audio additive timbres, not recordings of real instruments.
